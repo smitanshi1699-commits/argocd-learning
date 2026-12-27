@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-service
+  namespace: practice
+spec:
+  type: ClusterIP # Options: ClusterIP, NodePort, LoadBalancer, ExternalName
+  selector:
+    app: nginx-deploy   # Must match your Pod labels
+  ports:
+    - protocol: TCP
+      port: 80        # Port the Service listens on
+      targetPort: 80  # Port your container listens on
