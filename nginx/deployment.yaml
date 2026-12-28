@@ -17,7 +17,7 @@ spec:
         app: nginx-deploy
     spec:
       containers:
-      - image: nginix:latest
+      - image: nginx:latest
         name: nginx
         resources: {}
 status: {}
