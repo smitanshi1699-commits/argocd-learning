@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/smitanshi1699-commits/argocd-learning.git
-    targetRevision: main
+    targetRevision: v1.0.0
     path: nginx
   destination:
     server: https://kubernetes.default.svc
